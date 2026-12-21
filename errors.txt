@@ -1,0 +1,4 @@
+строка 4: экономика, - invalid literal for int() with base 10: ''
+строка 5: экономика,тысяча - invalid literal for int() with base 10: 'тысяча'
+строка 7: наука,None - invalid literal for int() with base 10: 'None'
+строка 9: технологии,15к - invalid literal for int() with base 10: '15к'
